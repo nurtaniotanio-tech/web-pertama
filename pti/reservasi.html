@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservasi | Rumah Sakit Kelompok 1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="rs.css">
+  <link rel="stylesheet" href="reserfasionline.css">
+</head>
+<body>
+<body>
+<div class="topbar">
+  <div class="container topbar-inner">
+    <a class="logo" href="logo.jpeg"><span class=""><img src="foto/logo.jpeg" alt="Logo RS" width="100"></span></a>
+    <div class="contacts">
+
+      <div><small>Layanan IGD:</small><a href="tel:+6282371668695">+ 62 823-7166-8695</a>
+        <br>
+         <b>Rumah habib</b></div>
+      <div><small>Reservasi:</small><a href="tel:+62 877-6108-0751">+ 62 877-6108-0751</a>
+        <br>
+         <b>Rumah satria</b> </div>
+      <div><small>WhatsApp Center:</small><a href="https://wa.me/6282372668695">+ 62 823-7266-8695</a> 
+      <br>
+      <b>Whatsapp only </b></div>
+      <div><small>Medical Check-Up:</small><a href="https://wa.me/6287761080751">+ 62 877-6108-0751</a>
+        <br>
+         <b>Whatsapp Only</b></div>
+    </div>
+    <div class="topbar-right">
+      <select id="lang" aria-label="Bahasa">
+        <option value="id">Bahasa Indonesia</option>
+        <option value="en">English</option>
+        <option value="zh">中文</option>
+      </select>
+      <div class="social">
+        <a href="https://www.facebook.com/share/14vHPV83hJt/" target="_blank" rel="noopener noreferrer">
+            <img src="foto/fesbuk.jpg" alt="Hubungi kami di Facebook" width="30" height="30"></a>
+        <a href="https://www.instagram.com/nurtanioz?bqrl=MW1pMzB4dmlhem94Mg==" target="_blank" rel="noopener noreferrer">
+            <img src="foto/instagram.jpg" alt="Hubungi kami di Instagram" width="30" height="30"></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container">
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false">☰ Menu</button>
+    <ul class="menu" id="menu">
+      <li><a href="rs.html">Beranda</a></li>
+      <li class="has-sub"><a href="#">Tentang Kami</a>
+        <ul class="sub"><li><a href="#">Visi Misi</a></li></ul></li>
+      <li class="has-sub"><a href="#">Layanan Kesehatan</a>
+        <ul class="sub"><li><a href="#">Pelayanan Medis</a></li><li><a href="#">Penunjang Medis</a></li><li><a href="#">Pelayanan Penunjang Umum</a></li></ul></li>
+      <li><a href="dokterkami.html">Dokter Kami</a></li>
+      <li><a href="reservasi.html">Reservasi Online</a></li>
+      <li><a href="#">Kamar Perawatan</a></li>
+      <li><a href="kontak.html">Hubungi Kami</a></li>
+    <li class="search-box">
+      <input class="srch" type="search" name="" placeholder="Cari..." aria-label="Cari">
+      <button class="submit" aria-label="Cari">🔍</button>
+    </li>
+    </ul>
+  </div>
+</nav>
+  <!-- RESERVASI ONLINE (BOOKING DOKTER) -->
+
+<div class="app">
+  <header><div class="brand">Booking Dokter Rumah Sakit</div><div class="steps" id="steps"></div><p class="stepname" id="stepname"></p></header>
+  <main id="main"></main>
+  <div id="foot"></div>
+</div>
+  <footer id="kontak">
+  <div class="container footer-grid">
+    <div><h3>Tentang Kami</h3><ul><li><a href="#">Visi Misi</a></li></ul></div>
+    <div><h3>Layanan Kesehatan</h3><ul><li><a href="#">Pelayanan Medis</a></li><li><a href="#">Penunjang Medis</a></li><li><a href="#">Pelayanan Penunjang Umum</a></li></ul></div>
+    <div class="contact-box">
+      <ul>
+        <li><a href="https://wa.me/6282372668695" target="_blank" rel="noopener noreferrer">Chat dengan Kami</a></li>
+        <li><a href="mailto:nurtaniotanio@gmail.com">nurtaniotanio@gmail.com</a></li>
+        <li>Jl. Bikini Bottom<br>Bikini Bottom</li>
+        <li><a href="https://maps.app.goo.gl/YwEptgUy62j1HsgB8" target="_blank" rel="noopener">Lihat Peta</a></li>
+        <li>
+        <a href="https://www.facebook.com/share/14vHPV83hJt/" target="_blank" rel="noopener noreferrer">
+            <img src="foto/fesbuk.jpg" alt="Hubungi kami di Facebook" width="30" height="30"></a>
+          <a href="https://www.instagram.com/nurtanioz?bqrl=MW1pMzB4dmlhem94Mg==" target="_blank" rel="noopener noreferrer">
+            <img src="foto/instagram.jpg" alt="Hubungi kami di Instagram" width="30" height="30"></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <div class="container">
+      <p>Rumah Sakit Kelompok 1 <br>Hak cipta © 2026. Seluruh hak cipta dilindungi undang-undang.</p>
+      <div class="foot-cta"><a href="#">Dokter Kami</a><a href="#">Reservasi</a></div>
+    </div>
+  </div>
+</footer>
+<script src="rs.js"></script>
+<script src="reserfasi.js"></script>
+</body>
+</html>
