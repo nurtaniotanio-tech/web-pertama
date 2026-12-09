@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1553c7">
+  <title>Pelayanan | Rumah Sakit Kelompok 1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="rs.css">
+</head>
+<body id="top">
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <a class="logo" href="index.html"><span class=""><img src="foto/logo.png" alt="Logo RS" width="100"></span></a>
+    <div class="contacts">
+
+      <div><small>Layanan IGD:</small><a href="tel:+62 896-8434-2133">+62 896-8434-2133</a>
+        <br>
+         <b>Rumah Fardad</b></div>
+      <div><small>Reservasi:</small><a href="tel:+62 877-6108-0751">+ 62 877-6108-0751</a>
+        <br>
+         <b>Rumah Syabil</b> </div>
+      <div><small>WhatsApp Center:</small><a href="https://wa.me/6289519946076">+62 895-1994-6076</a> 
+      <br>
+      <b>Whatsapp only </b></div>
+      <div><small>Medical Check-Up:</small><a href="https://wa.me/6289684342133">+62 896-8434-2133</a>
+        <br>
+         <b>Whatsapp Only</b></div>
+    </div>
+    <div class="topbar-right">
+      <select id="lang" aria-label="Bahasa">
+        <option value="id">Bahasa Indonesia</option>
+        <option value="en">English</option>
+        <option value="zh">中文</option>
+      </select>
+      <div class="social">
+        <a href="https://www.facebook.com/share/14vHPV83hJt/" target="_blank" rel="noopener noreferrer">
+            <img src="foto/fesbuk.jpg" alt="Hubungi kami di Facebook" width="30" height="30"></a>
+        <a href="https://www.instagram.com/nurtanioz?bqrl=MW1pMzB4dmlhem94Mg==" target="_blank" rel="noopener noreferrer">
+            <img src="foto/instagram.jpg" alt="Hubungi kami di Instagram" width="30" height="30"></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container">
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false">☰ Menu</button>
+    <ul class="menu" id="menu">
+      <li><a href="index.html">Beranda</a></li>
+      <li class="has-sub"><a href="#">Tentang Kami</a>
+        <ul class="sub"><li><a href="#">Visi Misi</a></li></ul></li>
+      <li class="has-sub"><a href="pelayanan.html">Layanan Kesehatan</a>
+      <ul class="sub"><li><a href="pelayanan.html#medis">Pelayanan Medis</a></li><li><a href="pelayanan.html#penunjang">Penunjang Medis</a></li><li><a href="pelayanan.html#umum">Pelayanan Penunjang Umum</a></li></ul></li>
+      <li><a href="dokterkami.html">Dokter Kami</a></li>
+      <li><a href="reservasi.html">Reservasi Online</a></li>
+      <li><a href="#">Kamar Perawatan</a></li>
+      <li><a href="kontak.html">Hubungi Kami</a></li>
+    <li class="search-box">
+      <input class="srch" type="search" name="" placeholder="Cari..." aria-label="Cari">
+      <button class="submit" aria-label="Cari">🔍</button>
+    </li>
+    </ul>
+  </div>
+</nav>
+<main>
+  <header class="svc-hero">
+    <h1>Layanan Kesehatan</h1>
+    <p class="lead">Pelayanan medis, penunjang medis, dan fasilitas umum Rumah Sakit Bikini Bottom untuk menemani kesembuhan Anda.</p>
+    <nav class="seg" aria-label="Kategori layanan"><a href="#medis">Pelayanan Medis</a><a href="#penunjang">Penunjang Medis</a><a href="#umum">Penunjang Umum</a></nav>
+  </header>
+<div class="svc-wrap">
+  <section class="svc-sec" id="medis"><div class="sec-head"><h2>Pelayanan Medis</h2><p>Layanan utama untuk pemeriksaan, perawatan, dan tindakan.</p></div>
+   <div class="svc-grid">
+    <a class="svc" href="tel:+6289684342133"><div class="foto" data-ic="🚑" style="--g:linear-gradient(145deg,#ffb3c1,#ff4d6d)"><img src="foto/igd.png" alt="Instalasi Gawat Darurat" loading="lazy" onerror="this.parentNode.classList.add('no-img');this.remove()"></div><div class="isi"><h3>Instalasi Gawat Darurat</h3><p>Penanganan kondisi darurat dengan tim medis siaga setiap saat.</p><span class="tag">Hubungi +62 896-8434-2133</span></div></a>
+    <a class="svc" href="dokterkami.html"><div class="foto" data-ic="🩺" style="--g:linear-gradient(145deg,#bde0fe,#4895ef)"><img src="foto/samadokter.png" alt="Rawat Jalan" loading="lazy" onerror="this.parentNode.classList.add('no-img');this.remove()"></div><div class="isi"><h3>Rawat Jalan</h3><p>Konsultasi dan pemeriksaan di poliklinik bersama dokter spesialis.</p><span class="tag">Lihat dokter</span></div></a>
+    <div class="svc"><div class="foto" data-ic="🛏️" style="--g:linear-gradient(145deg,#caffbf,#2ec4b6)"><img src="foto/cek.png" alt="Rawat Inap" loading="lazy" onerror="this.parentNode.classList.add('no-img');this.remove()"></div><div class="isi"><h3>Rawat Inap</h3><p>Perawatan pasien yang memerlukan observasi dan pemantauan berkelanjutan.</p></div></div>
+    <div class="svc"><div class="foto" data-ic="⚕️" style="--g:linear-gradient(145deg,#e0c3fc,#8e7dff)"><img src="foto/fasilitas.png" alt="Kamar Operasi" loading="lazy" onerror="this.parentNode.classList.add('no-img');this.remove()"></div><div class="isi"><h3>Kamar Operasi</h3><p>Tindakan bedah dengan ruang steril dan peralatan yang sesuai standar.</p></div></div>
+   </div></section>
+  <section class="svc-sec" id="penunjang"><div class="sec-head"><h2>Penunjang Medis</h2><p>Layanan yang mendukung diagnosis dan pemulihan pasien.</p></div>
+   <div class="svc-grid">
+    <div class="svc"><div class="foto" data-ic="🔬" style="--g:linear-gradient(145deg,#ffd6a5,#ff9f43)"><img src="foto/sampel.png" alt="Laboratorium" loading="lazy" onerror="this.parentNode.classList.add('no-img');this.remove()"></div><div class="isi"><h3>Laboratorium</h3><p>Pemeriksaan darah, urin, dan sampel lain untuk membantu diagnosis dokter.</p></div></div>
+    <div class="svc"><div class="foto" data-ic="🩻" style="--g:linear-gradient(145deg,#b8f2e6,#19b3a6)"><img src="foto/scan.png" alt="Radiologi" loading="lazy" onerror="this.parentNode.classList.add('no-img');this.remove()"></div><div class="isi"><h3>Radiologi</h3><p>Pemeriksaan penunjang berupa rontgen dan USG.</p></div></div>
+    <div class="svc"><div class="foto" data-ic="💊" style="--g:linear-gradient(145deg,#d8e2ff,#5b7cfa)"><img src="foto/farmasi.png" alt="Farmasi" loading="lazy" onerror="this.parentNode.classList.add('no-img');this.remove()"></div><div class="isi"><h3>Farmasi</h3><p>Penyediaan obat sesuai resep dokter beserta informasi penggunaannya.</p></div></div>
+    <div class="svc"><div class="foto" data-ic="🏃" style="--g:linear-gradient(145deg,#ffe29a,#ffb703)"><img src="foto/terapi.png" alt="Rehabilitasi Medik" loading="lazy" onerror="this.parentNode.classList.add('no-img');this.remove()"></div><div class="isi"><h3>Rehabilitasi Medik</h3><p>Terapi pemulihan fungsi gerak setelah cedera, operasi, atau sakit.</p></div></div>
+    <div class="svc"><div class="foto" data-ic="🥗" style="--g:linear-gradient(145deg,#ffb3c1,#ff4d6d)"><img src="foto/gizi.png" alt="Gizi" loading="lazy" onerror="this.parentNode.classList.add('no-img');this.remove()"></div><div class="isi"><h3>Gizi</h3><p>Konsultasi dan pengaturan makanan sesuai kondisi pasien.</p></div></div>
+   </div></section>
+  <section class="svc-sec" id="umum"><div class="sec-head"><h2>Pelayanan Penunjang Umum</h2><p>Fasilitas yang membuat kunjungan lebih nyaman.</p></div>
+   <div class="svc-grid">
+    <div class="svc"><div class="foto" data-ic="🚐" style="--g:linear-gradient(145deg,#bde0fe,#4895ef)"><img src="foto/mobil.png" alt="Ambulans" loading="lazy" onerror="this.parentNode.classList.add('no-img');this.remove()"></div><div class="isi"><h3>Ambulans</h3><p>Antar jemput pasien dengan kendaraan yang dilengkapi peralatan medis dasar.</p></div></div>
+    <div class="svc"><div class="foto" data-ic="🅿️" style="--g:linear-gradient(145deg,#caffbf,#2ec4b6)"><img src="foto/parkir.png" alt="Area Parkir" loading="lazy" onerror="this.parentNode.classList.add('no-img');this.remove()"></div><div class="isi"><h3>Area Parkir</h3><p>Tempat parkir untuk pasien dan pengunjung.</p></div></div>
+    <div class="svc"><div class="foto" data-ic="🍽️" style="--g:linear-gradient(145deg,#e0c3fc,#8e7dff)"><img src="foto/makan.jpg" alt="Kantin" loading="lazy" onerror="this.parentNode.classList.add('no-img');this.remove()"></div><div class="isi"><h3>Kantin</h3><p>Tempat makan bagi pasien serta keluarga.</p></div></div>
+   </div></section>
+</div>
+
+  <!-- MAP -->
+<section class="map">
+  <iframe title="Lokasi RS Kelompok 1" loading="lazy" allowfullscreen
+    referrerpolicy="strict-origin-when-cross-origin"
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1798.2938407291713!2d104.79433704539443!3d-2.991504456127009!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e3b762bf3cdaf7f%3A0x3b0b482ff74ac1a4!2sJM%20Plaju%2C%20Seberang%20Ulu%20II!5e0!3m2!1sid!2ssg!4v1796215610303!5m2!1sid!2ssg"></iframe>
+</section>
+
+</main>
+
+<footer id="kontak">
+  <div class="container footer-grid">
+    <div><h3>Tentang Kami</h3><ul><li><a href="#">Visi Misi</a></li></ul></div>
+    <div><h3>Layanan Kesehatan</h3><ul><li><a href="pelayanan.html#medis">Pelayanan Medis</a></li><li><a href="pelayanan.html#penunjang">Penunjang Medis</a></li><li><a href="pelayanan.html#umum">Pelayanan Penunjang Umum</a></li></ul></div>
+    <div class="contact-box">
+      <ul>
+        <li><a href="https://wa.me/6282372668695" target="_blank" rel="noopener noreferrer">Chat dengan Kami</a></li>
+        <li><a href="mailto:nurtaniotanio@gmail.com">nurtaniotanio@gmail.com</a></li>
+        <li>Jl. Bikini Bottom<br>Bikini bottom</li>
+        <li><a href="https://maps.app.goo.gl/YwEptgUy62j1HsgB8" target="_blank" rel="noopener">Lihat Peta</a></li>
+        <li>
+        <a href="https://www.facebook.com/share/14vHPV83hJt/" target="_blank" rel="noopener noreferrer">
+            <img src="foto/fesbuk.jpg" alt="Hubungi kami di Facebook" width="30" height="30"></a>
+          <a href="https://www.instagram.com/nurtanioz?bqrl=MW1pMzB4dmlhem94Mg==" target="_blank" rel="noopener noreferrer">
+            <img src="foto/instagram.jpg" alt="Hubungi kami di Instagram" width="30" height="30"></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <div class="container">
+      <p>Rumah Sakit Bikini Bottom <br>Hak cipta © 2026. Seluruh hak cipta dilindungi undang-undang.</p>
+      <div class="foot-cta"><a href="dokterkami/dokterkami.html">Dokter Kami</a><a href="reservasi.html">Reservasi</a></div>
+    </div>
+  </div>
+</footer>
+<a href="#top" id="backTop" class="back-top" title="Kembali ke atas">↑</a>
+<script src="rs.js"></script>
+</body>
+</html>
